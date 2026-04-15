@@ -1,0 +1,25 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files (add your CSV here)
+*.csv
+data/
+*.xlsx
+
+# Large files / outputs
+*.whl
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
