@@ -1,23 +1,36 @@
-<<<<<<< HEAD
-# Unlocking YouTube Channel Performance Secrets
+# YouTube Channel Performance Analysis & Revenue Prediction
 
-**Data Analyst Assessment Project**  
-**Author:** Julius Segbedzi  
-**Tools:** Python, Pandas, Seaborn, Scikit-learn, Jupyter Notebook  
+End-to-end data analysis and machine learning project that analyzes real YouTube video performance data (364 videos) to understand key drivers of success and predict **Estimated Revenue**.
 
-## Project Overview
-Analyzed real YouTube video analytics (364 videos) to uncover revenue drivers, engagement patterns, and build a predictive model for Estimated Revenue.
+## 📊 Project Overview
 
-## Key Findings
-- Views + Ad Impressions explain most revenue variance
-- Engagement Rate and Thumbnail CTR are high-impact levers
-- Random Forest model achieves **R² = 0.94+** (run notebook to see exact score)
+This project explores how different metrics affect YouTube video performance and builds a **Random Forest Regressor** model to predict the Estimated Revenue (USD) of videos based on engagement and content features.
 
-## How to Run
-```bash
-pip install pandas numpy matplotlib seaborn scikit-learn
-jupyter notebook youtube_performance_analysis.ipynb
-=======
-# youtube-channel-performance-analysis
-End-to-end Data Analysis &amp; ML project analyzing real YouTube video performance (364 videos). Built EDA, feature engineering, visualizations, and a Random Forest model to predict Estimated Revenue (R² = 0.94+). 
->>>>>>> a746311e206600c280942c6fc4bcb9c7c93e5dd1
+### Key Objectives:
+- Identify the strongest drivers of YouTube revenue and views
+- Analyze the relationship between video characteristics and performance
+- Build and evaluate a predictive machine learning model
+- Provide actionable business insights for content creators
+
+## 🛠 Technologies Used
+
+- **Python**
+- **Pandas** & **NumPy** — Data manipulation and analysis
+- **Matplotlib** & **Seaborn** — Data visualization
+- **Scikit-learn** — Machine Learning (RandomForestRegressor, train-test split, metrics)
+- **Jupyter Notebook**
+
+## 📈 Key Insights
+
+- **Ad Impressions** and **Watch Page Ads Revenue** are the strongest predictors of Estimated Revenue.
+- **Video Thumbnail CTR (%)**, **Engagement Rate**, and **Video Duration** significantly impact performance.
+- Videos with **5–15 minute duration** tend to perform better.
+- **Likes**, **Subscribers**, and **New Comments** also contribute meaningfully to revenue.
+- The model achieved an **R² score of ~0.575**, explaining approximately 57.5% of the variance in revenue.
+
+## 📁 Project Structure
+youtube-channel-performance-analysis/
+├── Youtube_work.ipynb          # Main Jupyter Notebook
+├── requirements.txt            # Required Python packages
+├── .gitignore                  # Git ignore file
+└── README.md
